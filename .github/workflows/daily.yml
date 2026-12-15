@@ -2,7 +2,7 @@ name: Daily Discord Ping
 
 on:
   schedule:
-    - cron: "19 20 * * *"
+    - cron: "19 13 * * *"
   workflow_dispatch:
 
 jobs:
